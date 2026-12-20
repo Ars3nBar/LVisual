@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "lvisual"
+version = "${version}"
+displayName = "LVisual"
+authors = "ars3nbar"
+description = '''
+Неоновые 3D-визуалы, GLSL-шейдеры, 3D-субтитры, встроенный плеер и кастомное меню.
+'''
+
+[[mixins]]
+config = "lvisual.mixins.json"
+
+[[dependencies.lvisual]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.lvisual]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21,1.22)"
+ordering = "NONE"
+side = "CLIENT"
