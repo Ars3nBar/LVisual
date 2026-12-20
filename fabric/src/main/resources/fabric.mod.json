@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "lvisual",
+  "version": "${version}",
+  "name": "LVisual",
+  "description": "Неоновые 3D-визуалы, GLSL-шейдеры, 3D-субтитры, встроенный плеер и кастомное меню в стиле Ars3nBar OS.",
+  "authors": [
+    "ars3nbar"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.ars3nbar.visuals.fabric.LVisualFabricClient"
+    ]
+  },
+  "mixins": [
+    "lvisual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21 <=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
